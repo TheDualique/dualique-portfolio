@@ -7,7 +7,7 @@ window.PORTFOLIO = {
   location: 'India',
   email: 'thedualique@gmail.com',
   accent: '#b77a32',
-  portrait: 'assets/dualique-logo.png',
+  portrait: 'dualique-logo.png',
   alternatePortrait: '',
   links: { whatsapp: '', instagram: 'https://www.instagram.com/thedualique/', linkedin: '', github: '' },
   resume: '',
