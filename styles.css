@@ -227,3 +227,8 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
 
 /* Remove the washed-out white shadow effect from the hero artwork */
 .hero-art img{mask-image:none!important;-webkit-mask-image:none!important;opacity:1!important;mix-blend-mode:multiply!important;filter:contrast(1.12) saturate(1.15)!important;}
+
+
+/* Strongly remove the cream wash over the large logo in the mobile hero */
+.hero-art:after{display:none!important;content:none!important;background:none!important;}
+.hero-art img,#hero-photo{mask:none!important;mask-image:none!important;-webkit-mask:none!important;-webkit-mask-image:none!important;opacity:1!important;filter:contrast(1.5) saturate(1.25) brightness(.98)!important;mix-blend-mode:multiply!important;}
