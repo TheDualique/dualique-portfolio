@@ -23,7 +23,7 @@
   (c.education||[]).forEach(e=>{const article=make('article');article.append(make('h5',e.school),make('p',[e.degree,e.period].filter(Boolean).join(' · ')));$('education-list').append(article)});
   if(!(c.education||[]).length)$('education-list').append(make('p','Add your school, college or university in the customizer.'));
   (c.projects||[]).forEach(p=>{const article=make('article');article.append(make('h5',p.title),make('p',(p.stack||[]).join(', ')));$('resume-projects').append(article)});
-  (c.skills||[]).forEach(skill=>{const chip=make('span',skill);$('resume-skills').append(chip);const card=make('article',undefined,'service-card');card.append(make('span','TECHNICAL TOOLKIT','eyebrow'),make('h3',skill));$('toolkit-grid').append(card)});
+  (c.skills||[]).forEach(skill=>{const chip=make('span',skill);$('resume-skills').append(chip);const card=make('article',undefined,'service-card');card.append(make('h3',skill));$('toolkit-grid').append(card)});
 
   const pd=$('project-dialog');
   function openProject(p){$('project-category').textContent=p.category;$('project-title').textContent=p.title;$('project-description').textContent=p.description;['project-stack','project-features','project-links'].forEach(id=>$(id).replaceChildren());(p.stack||[]).forEach(s=>$('project-stack').append(make('span',s)));(p.features||[]).forEach(f=>$('project-features').append(make('li',f)));if(safeUrl(p.demo))$('project-links').append(link('Launch Demo ↗',p.demo,'button primary'));if(safeUrl(p.github))$('project-links').append(link('Source ↗',p.github));pd.showModal()}
