@@ -190,3 +190,13 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
  #opening>img{bottom:19svh!important;}
  .opening-title p{margin-top:18px!important;}
 }
+
+
+/* Slightly enlarge intro logo and PLAY control; retain elegant glass styling */
+#opening>img{width:min(53vw,50svh)!important;height:min(53vw,50svh)!important;bottom:20svh!important;}
+.play-start{min-width:168px!important;padding:17px 48px!important;font-size:14px!important;letter-spacing:3.2px!important;border-radius:20px!important;background:#f6eddd55!important;border:1px solid #b77a3288!important;backdrop-filter:blur(22px) saturate(160%)!important;-webkit-backdrop-filter:blur(22px) saturate(160%)!important;box-shadow:0 10px 34px #4a260f20,inset 0 1px 0 #ffffffaa!important;}
+.play-start:hover{background:#f6eddd88!important;border-color:#b77a32bb!important;}
+@media(max-width:650px){
+ #opening>img{width:min(82vw,47svh)!important;height:min(82vw,47svh)!important;bottom:19svh!important;}
+ .play-start{min-width:150px!important;padding:15px 38px!important;font-size:13px!important;letter-spacing:2.8px!important;}
+}
