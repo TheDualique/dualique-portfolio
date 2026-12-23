@@ -214,3 +214,12 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
 #opening>img{bottom:14svh!important;}
 .play-start{bottom:9svh!important;}
 @media(max-width:650px){#opening>img{bottom:12svh!important;}.play-start{bottom:10svh!important;}}
+
+
+/* Slightly enlarge DUALIQUE intro title and tagline */
+.opening-title h1{font-size:clamp(60px,10vw,160px)!important;}
+.opening-title p{font-size:clamp(11px,1.2vw,14px)!important;letter-spacing:clamp(3.5px,.8vw,10px)!important;}
+@media(max-width:650px){
+ .opening-title h1{font-size:clamp(42px,11.5vw,74px)!important;}
+ .opening-title p{font-size:10px!important;letter-spacing:3.5px!important;margin-top:18px!important;}
+}
