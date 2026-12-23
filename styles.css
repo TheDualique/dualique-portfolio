@@ -176,3 +176,8 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
   #opening>img{bottom:15svh!important;width:min(76vw,43svh)!important;height:min(76vw,43svh)!important;max-width:90vw!important}
   .play-start{bottom:4svh!important;min-width:138px!important;padding:13px 32px!important;font-size:12px!important;letter-spacing:2.5px!important}
 }
+
+
+/* Lift intro emblem further so the glass PLAY button cannot overlap it */
+#opening>img{bottom:25svh!important;}
+@media(max-width:650px){#opening>img{bottom:23svh!important;}}
