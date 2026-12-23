@@ -44,3 +44,46 @@ dialog p,dialog li{color:#795b43}
 #intro-dialog{background:#f0e5d1}
 .secondary{border-color:#7a4a2133;color:#795b43}
 @media(max-width:760px){.hero-art:after{background:linear-gradient(90deg,#e8dcc5,transparent 60%)}}
+
+
+/* Dualique readability + glass polish */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+body,button,input,textarea{font-family:'DM Sans',Arial,sans-serif}
+h1,h2,.story-copy{font-family:'Playfair Display',Georgia,serif}
+header{background:linear-gradient(#e8dcc5f5,#e8dcc5df 70%,transparent);backdrop-filter:blur(14px)}
+nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
+.logo img{mix-blend-mode:multiply;border:0;outline:0;background:transparent}
+.hero-copy{background:linear-gradient(90deg,#e8dcc5f5 0%,#e8dcc5dc 72%,transparent 100%)}
+.hero-copy h1{font-size:clamp(52px,7.4vw,112px);white-space:nowrap;overflow-wrap:normal;letter-spacing:-.045em}
+.hero-copy .eyebrow{color:#8b5a22;letter-spacing:2.5px}
+.series-label{font-size:clamp(12px,1.25vw,16px);letter-spacing:4px;margin:10px 0 18px;color:#8b5a22}
+.hero-copy p{color:#624027}
+.hero-art:after{background:linear-gradient(90deg,#e8dcc5 0%,#e8dcc5aa 12%,transparent 45%)}
+.primary,.button.primary,.play-start{background:#4a260f;color:#fff3df;border:1px solid #4a260f;box-shadow:0 8px 24px #4a260f20}
+.primary:hover,.play-start:hover{background:#6a3c1c;color:#fff8ed}
+.play-start{font-size:16px;min-width:128px}
+#profiles h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(32px,4vw,46px)}
+#profiles p{font-size:15px;color:#624027}
+.profile-grid{gap:28px}
+.profile-grid button span{width:142px;height:142px;font-size:58px;box-shadow:0 12px 28px #4a260f14;border-radius:18px}
+.profile-grid b{font-size:14px;color:#4a260f}
+.service-card,.project-card,.resume-sheet,.product-statement,#chapter-links a{background:linear-gradient(145deg,#f6eddd,#e1ceb0);border:1px solid #b8956a66;box-shadow:0 12px 30px #4a260f12;color:#4a260f}
+.service-card h3,.project-card h3,.resume-sheet h3,.product-statement h3{font-family:'Playfair Display',Georgia,serif;color:#4a260f;font-size:clamp(22px,2.4vw,30px)}
+.service-card .number,.project-card span,.project-card small,.resume-columns h4{color:#9a6425}
+.service-card p,.project-card p,.resume-columns p,.product-statement p{color:#624027;font-size:14px;line-height:1.75}
+.project-card h3{font-size:clamp(30px,3.4vw,44px);margin:65px 0 16px}
+#chapter-links a{font-size:17px;min-width:200px}
+#chapter-links a span{font-size:11px;color:#8b5a22}
+.story-copy{font-size:clamp(24px,3vw,38px);color:#4a260f;line-height:1.45}
+.resume-skill-list span{font-size:15px;font-weight:600;color:#624027}
+.resume-columns h4{font-size:13px}
+.resume-columns h5{font-size:15px;color:#4a260f}
+#journey-tabs button{font-size:15px;padding:16px 22px;background:#f6eddd;color:#624027;border-color:#b8956a66}
+#journey-panel{background:linear-gradient(90deg,#ddc59b88,#f6eddd44);border-color:#b77a32}
+#journey-panel h3{font-family:'Playfair Display',Georgia,serif;font-size:32px;color:#4a260f}
+#journey-panel p{color:#624027;font-size:15px}
+#contact h2{font-family:'Playfair Display',Georgia,serif}
+.floating-chip{background:#f6edddcc;border-color:#b8956a66;box-shadow:0 10px 30px #4a260f12}
+.floating-chip span,.floating-chip b{color:#624027}
+@media(max-width:900px){.hero-copy h1{font-size:clamp(48px,7vw,82px)}}
+@media(max-width:650px){.hero-copy h1{font-size:clamp(42px,12vw,76px);white-space:nowrap}.series-label{letter-spacing:3px}.profile-grid button span{width:112px;height:112px;font-size:48px}.profile-grid b{font-size:13px}.hero-copy{background:linear-gradient(0deg,#e8dcc5 0%,#e8dcc5e8 72%,transparent)}}
