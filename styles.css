@@ -119,3 +119,23 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
 #opening>img{height:60svh!important;clip-path:circle(49% at 50% 50%)}
 .logo img{height:48px;width:48px;object-fit:contain}
 }
+
+/* Refine intro mark: perfectly circular crop, no square/halo edge */
+#opening>img{
+  width:min(72vw,60svh)!important;
+  height:min(72vw,60svh)!important;
+  max-width:none!important;
+  object-fit:contain!important;
+  aspect-ratio:1/1!important;
+  border-radius:50%!important;
+  clip-path:circle(50% at 50% 50%)!important;
+  mask:none!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  background:transparent!important;
+  mix-blend-mode:multiply!important;
+}
+@media(min-width:651px){
+ #opening>img{width:min(54vw,58svh)!important;height:min(54vw,58svh)!important}
+}
