@@ -19,7 +19,7 @@
   (c.skills||[]).forEach(s=>$('skills').append(make('span',s)));
   (c.services||[]).forEach((s,i)=>{const a=make('article',undefined,'service-card tilt');a.append(make('span',String(i+1).padStart(2,'0'),'number'),make('h3',s.title),make('p',s.detail));$('service-grid').append(a)});
 
-  $('resume-name').textContent=c.name;
+  $('resume-name').textContent=c.foundationName||c.firstName||c.name;
   (c.education||[]).forEach(e=>{const article=make('article');article.append(make('h5',e.school),make('p',[e.degree,e.period].filter(Boolean).join(' · ')));$('education-list').append(article)});
   if(!(c.education||[]).length)$('education-list').append(make('p','Add your school, college or university in the customizer.'));
   (c.projects||[]).forEach(p=>{const article=make('article');article.append(make('h5',p.title),make('p',(p.stack||[]).join(', ')));$('resume-projects').append(article)});
@@ -34,7 +34,7 @@
   (c.milestones||[]).forEach(m=>{const a=make('article',undefined,'service-card');a.append(make('span',m.organization,'eyebrow'),make('h3',m.title),make('p',m.detail));$('milestone-grid').append(a)});
   (c.credentials||[]).forEach(m=>{if(safeUrl(m.url))$('credential-list').append(link(m.title+' ↗',m.url,''))});
   if(!(c.milestones||[]).length&&!(c.credentials||[]).length)$('moments').hidden=true;
-  const contacts=[['WhatsApp',c.links?.whatsapp],['Email',c.email?'mailto:'+c.email:''],['Instagram',c.links?.instagram],['LinkedIn',c.links?.linkedin],['GitHub',c.links?.github]];contacts.forEach(([name,url])=>{if(safeUrl(url))$('contact-links').append(link(name+' ↗',url))});
+  const contacts=[['WhatsApp',c.links?.whatsapp],['Email',c.email?'mailto:'+c.email:''],['Instagram',c.links?.instagram],['Facebook',c.links?.facebook],['LinkedIn',c.links?.linkedin],['GitHub',c.links?.github]];contacts.forEach(([name,url])=>{if(safeUrl(url))$('contact-links').append(link(name+' ↗',url))});
   const chapters=[['about','The Pilot'],['services','Services'],['work','Projects'],['journey','How I Work'],['moments','Community'],['contact','Connect']];chapters.filter(([id])=>!$(id).hidden).forEach(([id,name],i)=>{const a=make('a');a.href='#'+id;a.dataset.section=id;a.append(make('span','EPISODE '+String(i+1).padStart(2,'0')),make('b',name));$('chapter-links').append(a)});
   const open=$('opening'),profiles=$('profiles');let opener;
   function stage(which){document.querySelectorAll('header,main,footer').forEach(el=>el.inert=which!=='home');open.hidden=which!=='opening';profiles.hidden=which!=='profiles';document.body.style.overflow=which==='home'?'':'hidden';if(which==='profiles')profiles.querySelector('button').focus()}
