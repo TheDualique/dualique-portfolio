@@ -139,3 +139,8 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
 @media(min-width:651px){
  #opening>img{width:min(54vw,58svh)!important;height:min(54vw,58svh)!important}
 }
+
+
+/* Logo visibility fix: show the full artwork without circular cropping */
+#opening>img{clip-path:none!important;border-radius:0!important;object-fit:contain!important;mask-image:none!important;mask:none!important;}
+.logo img{clip-path:none!important;border-radius:0!important;object-fit:contain!important;mask-image:none!important;mask:none!important;}
