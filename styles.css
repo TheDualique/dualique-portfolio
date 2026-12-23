@@ -87,3 +87,20 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
 .floating-chip span,.floating-chip b{color:#624027}
 @media(max-width:900px){.hero-copy h1{font-size:clamp(48px,7vw,82px)}}
 @media(max-width:650px){.hero-copy h1{font-size:clamp(42px,12vw,76px);white-space:nowrap}.series-label{letter-spacing:3px}.profile-grid button span{width:112px;height:112px;font-size:48px}.profile-grid b{font-size:13px}.hero-copy{background:linear-gradient(0deg,#e8dcc5 0%,#e8dcc5e8 72%,transparent)}}
+
+/* Focused fixes from the mobile review */
+.logo img{clip-path:circle(48% at 50% 50%);mix-blend-mode:multiply;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important}
+#toolkit-grid .service-card{min-height:0;height:auto;padding:22px 24px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+#toolkit-grid .service-card .eyebrow{display:none}
+#toolkit-grid .service-card h3{margin:0;font-size:clamp(22px,2.8vw,30px);line-height:1.25}
+.opening-title{top:30%;transform:translateY(-38svh)}
+@keyframes titles{0%,35%{opacity:0;filter:blur(20px);transform:translateY(-38svh) scale(1.2)}50%,65%{opacity:1;filter:none;transform:translateY(-38svh)}100%{opacity:1;transform:translateY(-38svh)}}
+@media(max-width:650px){
+.logo img{height:48px;width:48px;object-fit:cover;clip-path:circle(47% at 50% 50%)}
+#toolkit-grid{grid-template-columns:1fr;gap:12px}
+#toolkit-grid .service-card{padding:18px 20px;border-radius:14px}
+#toolkit-grid .service-card h3{font-size:25px}
+.opening-title{top:28%}
+.opening-title h1{font-size:clamp(52px,13vw,88px);white-space:nowrap;overflow-wrap:normal;letter-spacing:-.04em;margin:0 10px}
+.opening-title p{font-size:10px;letter-spacing:4px;margin-top:16px}
+}
