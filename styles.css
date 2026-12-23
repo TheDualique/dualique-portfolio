@@ -200,3 +200,12 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
  #opening>img{width:min(82vw,47svh)!important;height:min(82vw,47svh)!important;bottom:19svh!important;}
  .play-start{min-width:150px!important;padding:15px 38px!important;font-size:13px!important;letter-spacing:2.8px!important;}
 }
+
+
+/* Compact the intro composition: bring the emblem and PLAY closer to the title */
+#opening>img{bottom:24svh!important;}
+.play-start{bottom:9svh!important;}
+@media(max-width:650px){
+ #opening>img{bottom:23svh!important;}
+ .play-start{bottom:8svh!important;}
+}
