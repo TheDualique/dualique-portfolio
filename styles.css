@@ -181,3 +181,12 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
 /* Lift intro emblem further so the glass PLAY button cannot overlap it */
 #opening>img{bottom:25svh!important;}
 @media(max-width:650px){#opening>img{bottom:23svh!important;}}
+
+
+/* Fine-tune intro logo and atelier tagline spacing */
+#opening>img{bottom:20svh!important;}
+.opening-title p{margin-top:22px!important;}
+@media(max-width:650px){
+ #opening>img{bottom:19svh!important;}
+ .opening-title p{margin-top:18px!important;}
+}
