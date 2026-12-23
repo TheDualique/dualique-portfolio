@@ -223,3 +223,7 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
  .opening-title h1{font-size:clamp(42px,11.5vw,74px)!important;}
  .opening-title p{font-size:10px!important;letter-spacing:3.5px!important;margin-top:18px!important;}
 }
+
+
+/* Remove the washed-out white shadow effect from the hero artwork */
+.hero-art img{mask-image:none!important;-webkit-mask-image:none!important;opacity:1!important;mix-blend-mode:multiply!important;filter:contrast(1.12) saturate(1.15)!important;}
