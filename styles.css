@@ -209,3 +209,8 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
  #opening>img{bottom:23svh!important;}
  .play-start{bottom:8svh!important;}
 }
+
+/* Corrected compact intro layout: lower emblem, raise PLAY */
+#opening>img{bottom:14svh!important;}
+.play-start{bottom:9svh!important;}
+@media(max-width:650px){#opening>img{bottom:12svh!important;}.play-start{bottom:10svh!important;}}
