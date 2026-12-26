@@ -21,7 +21,11 @@ window.PORTFOLIO = {
     {title:'YouTube Thumbnails',detail:'Clear, expressive thumbnail concepts designed to catch attention.'}
   ],
   projects: [
-    {title:'Portfolio in Progress',category:'Creative Experiments',description:'We are currently building our portfolio with product advertising designs and creative experiments. Selected work will be added here as it is completed.',stack:['Canva','Made with love'],features:['Product advertising concepts','Visual design experiments','Portfolio currently in progress'],demo:'',github:'',accent:'#b77a32'}
+    {title:'Audio & Headphones',category:'Audio & Headphones',description:'Product advertising concepts for audio and headphone designs. Selected visuals will be added soon.',stack:['Canva','Made with love'],features:['Product advertising','Portfolio in progress'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Watches',category:'Watches',description:'Creative product poster concepts featuring watches. Selected visuals will be added soon.',stack:['Canva','Made with love'],features:['Product advertising','Portfolio in progress'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Jewellery',category:'Jewellery',description:'Elegant advertising concepts for jewellery products. Selected visuals will be added soon.',stack:['Canva','Made with love'],features:['Product advertising','Portfolio in progress'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Eyewear',category:'Eyewear',description:'Product poster concepts for sunglasses and eyewear. Selected visuals will be added soon.',stack:['Canva','Made with love'],features:['Product advertising','Portfolio in progress'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Footwear',category:'Footwear',description:'Product advertising concepts for shoes and footwear. Selected visuals will be added soon.',stack:['Canva','Made with love'],features:['Product advertising','Portfolio in progress'],demo:'',github:'',accent:'#b77a32'}
   ],
   skills: ['Canva','A whole lot of love'],
   journey: [
