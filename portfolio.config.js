@@ -10,7 +10,7 @@ window.PORTFOLIO = {
   accent: '#b77a32',
   portrait: 'dualique-logo.png',
   alternatePortrait: '',
-  links: { whatsapp: '', instagram: 'https://www.instagram.com/thedualique/', facebook: 'https://www.facebook.com/TheDualique', linkedin: '', github: '' },
+  links: { whatsapp: '', instagram: 'https://www.instagram.com/thedualique/', facebook: 'https://www.facebook.com/share/1FLjvPsmn8/', linkedin: '', github: '' },
   resume: '',
   about: "Dualique is a creative atelier founded by two student designers who turn ideas into visuals with a little extra love. We create thoughtful, scroll-stopping designs for people and brands. Our journey is just beginning, and we’re building our portfolio one creative experiment at a time.",
   services: [
