@@ -254,3 +254,14 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
 .project-card h3{font-family:inherit;font-size:clamp(24px,3vw,34px);line-height:1.1;margin:10px 20px 12px;color:#4b2b16}
 .project-card p{font-size:13px;color:#654a31;margin:0 20px 16px}
 .project-card small{display:block;padding:0 20px 20px;color:#9a6b30}
+
+
+/* Mobile portfolio: horizontal swipe rail instead of a tall stacked list */
+@media(max-width:650px){
+  #project-rail.project-rail{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory!important;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;gap:16px!important;padding:12px var(--gutter) 24px!important;margin-inline:calc(-1 * var(--gutter));scrollbar-width:none!important}
+  #project-rail.project-rail::-webkit-scrollbar{display:none!important}
+  #project-rail .project-card{flex:0 0 84vw!important;width:84vw!important;max-width:420px;min-width:84vw!important;scroll-snap-align:center!important}
+  /* Tighten the intro composition on phones so its elements feel grouped */
+  #opening>img{bottom:18svh!important;width:min(76vw,43svh)!important;height:min(76vw,43svh)!important}
+  .play-start{bottom:8svh!important}
+}
