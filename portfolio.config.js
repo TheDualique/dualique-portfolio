@@ -21,11 +21,16 @@ window.PORTFOLIO = {
     {title:'YouTube Thumbnails',detail:'Clear, expressive thumbnail concepts designed to catch attention.'}
   ],
   projects: [
-    {title:'Audio & Headphones',category:'Audio & Headphones',description:'Product advertising concepts for audio and headphone designs. Selected visuals will be added soon.',stack:['Canva','Made with love'],features:['Product advertising','Portfolio in progress'],demo:'',github:'',accent:'#b77a32'},
-    {title:'Watches',category:'Watches',description:'Creative product poster concepts featuring watches. Selected visuals will be added soon.',stack:['Canva','Made with love'],features:['Product advertising','Portfolio in progress'],demo:'',github:'',accent:'#b77a32'},
-    {title:'Jewellery',category:'Jewellery',description:'Elegant advertising concepts for jewellery products. Selected visuals will be added soon.',stack:['Canva','Made with love'],features:['Product advertising','Portfolio in progress'],demo:'',github:'',accent:'#b77a32'},
-    {title:'Eyewear',category:'Eyewear',description:'Product poster concepts for sunglasses and eyewear. Selected visuals will be added soon.',stack:['Canva','Made with love'],features:['Product advertising','Portfolio in progress'],demo:'',github:'',accent:'#b77a32'},
-    {title:'Footwear',category:'Footwear',description:'Product advertising concepts for shoes and footwear. Selected visuals will be added soon.',stack:['Canva','Made with love'],features:['Product advertising','Portfolio in progress'],demo:'',github:'',accent:'#b77a32'}
+    {title:'Puma Suede Classic',category:'Footwear',image:'assets/portfolio/1000036001.webp',description:'A bold, classic sneaker product advertisement.',stack:['Canva','Made with love'],features:['Footwear advertising poster'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Running Shoe — Run Further',category:'Footwear',image:'assets/portfolio/1000036015.webp',description:'A dynamic running shoe campaign concept.',stack:['Canva','Made with love'],features:['Footwear advertising poster'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Black Jones Aviator',category:'Eyewear',image:'assets/portfolio/1000036004.webp',description:'A stylish aviator sunglasses product poster.',stack:['Canva','Made with love'],features:['Eyewear advertising poster'],demo:'',github:'',accent:'#b77a32'},
+    {title:'SV Fancy Bangles',category:'Jewellery',image:'assets/portfolio/1000036005.webp',description:'A festive gold-toned bangles advertising concept.',stack:['Canva','Made with love'],features:['Jewellery advertising poster'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Manubhai Jewellers Gold Ring',category:'Jewellery',image:'assets/portfolio/1000036006.webp',description:'A refined gold ring product advertising poster.',stack:['Canva','Made with love'],features:['Jewellery advertising poster'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Sonata Sleek',category:'Watches',image:'assets/portfolio/1000036008.webp',description:'A modern blue-toned watch advertising concept.',stack:['Canva','Made with love'],features:['Watch advertising poster'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Longines Spirit Pilot',category:'Watches',image:'assets/portfolio/1000036013.webp',description:'A premium editorial watch product poster.',stack:['Canva','Made with love'],features:['Watch advertising poster'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Time Smart',category:'Watches',image:'assets/portfolio/1000036019.webp',description:'A contemporary smartwatch advertising concept.',stack:['Canva','Made with love'],features:['Watch advertising poster'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Sound In Style — Headphones',category:'Audio & Headphones',image:'assets/portfolio/1000036017.webp',description:'A warm-toned headphone product advertising poster.',stack:['Canva','Made with love'],features:['Audio advertising poster'],demo:'',github:'',accent:'#b77a32'},
+    {title:'Sound In Style — Earbuds',category:'Audio & Headphones',image:'assets/portfolio/1000036018.webp',description:'A bright, fresh earbuds product advertising poster.',stack:['Canva','Made with love'],features:['Audio advertising poster'],demo:'',github:'',accent:'#b77a32'}
   ],
   skills: ['Canva','A whole lot of love'],
   journey: [
