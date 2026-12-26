@@ -239,3 +239,9 @@ nav{font-size:14px;gap:clamp(18px,3vw,34px);color:#624027}
  .hero-art img,#hero-photo{filter:brightness(.42) contrast(2.15) saturate(1.7)!important;opacity:1!important;mix-blend-mode:multiply!important;}
  .hero-art:after{display:none!important;}
 }
+
+
+/* Portfolio category filter controls */
+.portfolio-categories{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;margin-bottom:18px}
+.category-filter{border:1px solid rgba(190,151,99,.35);background:rgba(126,91,52,.12);color:var(--ink);padding:10px 16px;border-radius:999px;font:inherit;font-size:.82rem;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.category-filter:hover,.category-filter.active{background:#9b7547;color:#fff8ec;border-color:#c4a06b}
